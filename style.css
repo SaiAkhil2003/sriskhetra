@@ -1,0 +1,125 @@
+:root { /*Root is for entire website*/
+    --glass-bg: rgba(255, 255, 255, 0.15);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --text-color: #ffffff;
+    --accent-gold: #ffd700;
+}
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+    min-height: 100vh; /*We should not give any other value than 100 vh*//* Changed from height to min-height to allow scrolling if content is long */
+    display: grid;
+    place-items: center;
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+.glass-container {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3em; 
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); /*0.37 is opacity*/
+    text-align: center;
+    margin: 20px 0;
+}
+
+select, .primary-btn { 
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+option{
+    background-color: #112b2c;
+}
+
+
+.primary-btn {
+    background: #e94560;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s; 
+    margin-top: 2rem;
+    border: none;
+} 
+
+.secondary-btn {
+    background: #4a4a6a;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    color: white;
+    font-size: 1rem;
+    margin-left: 10px;
+}
+
+.button-container {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#mantraHeading {
+    color: var(--accent-gold);
+    text-shadow: 0 0 10px var(--accent-gold), 0 0 20px var(--accent-gold);
+    margin-top: 1.5rem;
+}
+
+#descriptionHeading {
+    color: var(--accent-gold);
+    text-shadow: 0 0 10px var(--accent-gold), 0 0 20px var(--accent-gold);
+    margin-top: 1.5rem;
+}
+
+#descriptionText {
+    white-space: pre-line;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+#mantraText {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #fff;
+    background: rgba(255, 215, 0, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid var(--accent-gold);
+}
+
+#mediaContainer {
+    margin: 1rem 0;
+}
+
+#deityImage {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+#deityVideo {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hidden {
+    display: none;
+}
